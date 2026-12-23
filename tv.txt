@@ -60,5 +60,8 @@ CCTV17,http://198.204.228.26/live/cctv17hd.m3u8?ysp
 辽宁生活,http://120.76.248.139/live/bfgd/4200000073.m3u8
 辽宁经济,http://120.76.248.139/live/bfgd/4200000480.m3u8
 辽宁经济,http://120.76.248.139/live/bfgd/4200000076.m3u8
+辽宁经济（移动）,http://39.134.61.219/PLTV/88888888/224/3221226504/index.m3u8
 辽宁都市,http://120.76.248.139/live/bfgd/4200000610.m3u8
 辽宁都市,http://120.76.248.139/live/bfgd/4200000068.m3u8
+辽宁都市（移动）,http://39.134.61.219/PLTV/88888888/224/3221226524/index.m3u8
+辽宁都市（移动）,http://ltcottcdnfh.ln.chinamobile.com/PLTV/11/224/3221226760/index.m3u8

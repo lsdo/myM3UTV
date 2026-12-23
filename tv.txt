@@ -1,8 +1,7 @@
 央视,#genre#
 CCTV1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
-CCTV1,http://219.147.245.238:25480/newlive/live/hls/1/live.m3u8
+CCTV1,http://49.70.189.165:60001/tsfile/live/0001_1.m3u8?key=txiptv
 CCTV2,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
-CCTV2,http://221.226.51.220:50081/newlive/live/hls/2/live.m3u8
 CCTV3,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 CCTV4,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 CCTV4,http://198.204.228.26/live/cctv4hd.m3u8?ysp
@@ -13,13 +12,10 @@ CCTV6,http://74.91.26.218:82/live/cctv6hd.m3u8
 CCTV7,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 CCTV7,http://192.151.150.154/live/cctv7hd.m3u8
 CCTV8,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
-CCTV8,http://219.147.245.238:25480/newlive/live/hls/9/live.m3u8
 CCTV9,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 CCTV9,http://192.151.150.154/live/cctv9hd.m3u8
-CCTV9,http://219.147.245.238:25480/newlive/live/hls/10/live.m3u8
 CCTV10,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 CCTV10,http://192.151.150.154/live/cctv10hd.m3u8
-CCTV10,http://219.147.245.238:25480/newlive/live/hls/11/live.m3u8
 CCTV16,http://58.54.146.106:85/tsfile/live/1019_1.m3u8?key=txiptv
 CCTV16,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-16-HQ/G_CCTV-16-HQ.m3u8
 CCTV16,http://204.12.221.218:8181/3m1080p/cctv16.m3u8
@@ -50,7 +46,6 @@ CCTV17,http://198.204.228.26/live/cctv17hd.m3u8?ysp
 甘肃卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
 西藏卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
 贵州卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
-重庆卫视,http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8
 重庆卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
 黑龙江卫视,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 辽宁卫视,http://192.151.150.154/live/lnwshd.m3u8
